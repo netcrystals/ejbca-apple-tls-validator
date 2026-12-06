@@ -1,0 +1,20 @@
+# Build output (released jars belong to GitHub Releases, not to the repository)
+dist/
+build/
+classes/
+test-classes/
+*.class
+*.jar
+
+# Private local settings of build.sh (see build.local.env.example)
+build.local.env
+
+# IDE and operating system files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.DS_Store
+Thumbs.db
